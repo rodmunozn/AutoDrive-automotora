@@ -1,0 +1,113 @@
+/* Estilo general de la aplicación (RF7) */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #F4F6F9;
+}
+
+.titulo-principal {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1E293B;
+}
+
+.subtitulo {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #334155;
+}
+
+.panel-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8px;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8px;
+    -fx-padding: 12px;
+}
+
+.btn-primario {
+    -fx-background-color: #2563EB;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+
+.btn-primario:hover {
+    -fx-background-color: #1D4ED8;
+}
+
+.btn-secundario {
+    -fx-background-color: #E2E8F0;
+    -fx-text-fill: #1E293B;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+
+.btn-peligro {
+    -fx-background-color: #DC2626;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+
+/* =========================================================
+   VARIANTE I2: Estilos diferenciados por estado en TableView
+   ========================================================= */
+.table-row-cell.estado-ingresado {
+    -fx-background-color: #DCFCE7;
+}
+.table-row-cell.estado-ingresado .text {
+    -fx-fill: #14532D;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell.estado-reservado {
+    -fx-background-color: #FEF3C7;
+}
+.table-row-cell.estado-reservado .text {
+    -fx-fill: #78350F;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell.estado-vendido {
+    -fx-background-color: #E2E8F0;
+}
+.table-row-cell.estado-vendido .text {
+    -fx-fill: #475569;
+}
+
+/* Mantener contraste al seleccionar una fila */
+.table-row-cell:selected {
+    -fx-background-color: #3B82F6;
+}
+.table-row-cell:selected .text {
+    -fx-fill: #FFFFFF;
+}
+
+/* Badges de leyenda superior */
+.badge-ingresado {
+    -fx-background-color: #DCFCE7;
+    -fx-text-fill: #14532D;
+    -fx-padding: 4px 10px;
+    -fx-background-radius: 12px;
+    -fx-font-weight: bold;
+}
+.badge-reservado {
+    -fx-background-color: #FEF3C7;
+    -fx-text-fill: #78350F;
+    -fx-padding: 4px 10px;
+    -fx-background-radius: 12px;
+    -fx-font-weight: bold;
+}
+.badge-vendido {
+    -fx-background-color: #E2E8F0;
+    -fx-text-fill: #475569;
+    -fx-padding: 4px 10px;
+    -fx-background-radius: 12px;
+    -fx-font-weight: bold;
+}
